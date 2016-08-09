@@ -68,6 +68,9 @@ for(entryCount = 0;entryCount<numEntries;entryCount++)
   index = min(index,MAX_INDEX);
   index = max(index,MIN_INDEX);
 }
+ ...
+for(entryCount = 0;entryCount<numEntries;entryCount++)
+  LookupEntry(entryCount，tableIndex[entryCount]);
 </pre>
 *用给子程序命名的方法给宏命名
 C++语言中给宏命名的方式是全部使用大写字母。如果能用子程序来代替宏，那么给宏命名的时候就应该采用给子程序命名的规则。这样当你想用子程序代替宏的时候，除了需要修改相关的子程序外，其他的不需要改动。
