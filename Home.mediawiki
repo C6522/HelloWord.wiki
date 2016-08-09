@@ -58,8 +58,9 @@ int Sample (int inputVal){
   index = max(index,MIN_INDEX);
   ...
 for(entryCount = 0;entryCount<numEntries;entryCount++)
-  LookupEntry(entryCount，tableIndex[entryCount]);/*在for循环语句中只有宏的第一部分代码被执行。即index = (key-10)/5*/
+  LookupEntry(entryCount，tableIndex[entryCount]);
 </pre>
+在上面的代码中，for循环语句中只有宏的第一部分代码被执行。即“index = (key-10)/5；”被执行。
 *'''可以工作含有多条语句的宏'''
 <pre>
 #define LookupEntry(key,index){
