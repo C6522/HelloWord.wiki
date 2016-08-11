@@ -20,15 +20,15 @@ public class Man{
 循环依赖就是A类中的子程序调用了B类中的子程序。然后B类中的子程序又调用了A类中的子程序。循环依赖会让系统难于测试，因为你既无法单独测试A类，也无法单独测试B类。
 *'''坏的代码'''
 <pre>
- class Dog {
+class Dog {
 	    public void eat(){
 	    	Cat.sleep();
 	    } 
 }
-public class Cat {	
+class Cat {	
 	 public static void sleep(){
-	        Dog test = new Dog();
-	        test.eat();
+	        Dog d = new Dog();
+	        d.eat();
 	    }
 }
 </pre>
