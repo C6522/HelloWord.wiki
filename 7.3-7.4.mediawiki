@@ -80,6 +80,7 @@ Class A{
 } 
 </pre>
  *'''好的代码'''
+<pre>
 Class A{
    public int maxNum(int a,int b){  //把判断语句写在方法中代码的主流程和判断代码都变得更加清晰。
        if(a>b){
@@ -87,3 +88,4 @@ Class A{
 }
 }
 }
+</pre>
