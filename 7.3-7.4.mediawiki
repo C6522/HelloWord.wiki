@@ -89,3 +89,11 @@ Class A{
 }
 }
 </pre>
+*不要使用空的catch语句（工号C6522 董飞）
+有时你可能
+<pre>
+try{
+   int a=2/0;
+}catch(Exception e){
+}
+</pre>
